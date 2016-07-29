@@ -1,3 +1,5 @@
+![](https://vatdeg-sn3301.files.1drv.com/y3mZU0PDn1rtrgueccDWgcOZ3xzmfyq-DHW3FvTam3i6sZLS_NFr31d7xNhwd1S2_MNuRYjWe4RAEQdVSJQjrqDIHfOcxWoF0iTTFq6UxtHnQqm8Cz1kVxvURpUsdV2YnfmwelVQY3QVJ8E_vDG37eXyBb0JVX_R7U1sDERZ7ZodIU?width=660&height=376&cropmode=none)
+
 <p>I’ve had a Current Cost Power Monitor for a number of years which worked well until we put solar on the roof.  The Current Cost can’t determine which direction the power is flowing and so power generation and consumption are added together on the Current Cost display rendering it unusable.</p>
 
 <p>The solution I came up with is actually two projects that communicate via RF. </p>
